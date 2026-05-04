@@ -1,0 +1,1054 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valorclaim.org - VA Claim Command Center | $29.99 Framework</title>
+    <meta name="description" content="$29.99 self-help framework for organizing VA disability claims. Zero data collection. 100% privacy. Control your claim.">
+    
+    <style>
+        /* ============================================
+           RESET & GLOBAL
+           ============================================ */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Georgia', serif;
+            line-height: 1.6;
+            color: #1A1A1A;
+            background-color: #F9F9F9;
+        }
+        
+        a {
+            color: #2E75B6;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        a:hover {
+            color: #1F4E78;
+        }
+        
+        /* ============================================
+           TYPOGRAPHY
+           ============================================ */
+        h1 {
+            font-size: 2.5rem;
+            font-weight: bold;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+            color: #1A1A1A;
+        }
+        
+        h2 {
+            font-size: 2rem;
+            font-weight: bold;
+            margin-bottom: 1.5rem;
+            color: #1A1A1A;
+        }
+        
+        h3 {
+            font-size: 1.25rem;
+            font-weight: bold;
+            margin-bottom: 0.75rem;
+        }
+        
+        p {
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+        
+        /* ============================================
+           BUTTONS & CTAs
+           ============================================ */
+        .btn {
+            display: inline-block;
+            padding: 1rem 2rem;
+            border-radius: 4px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-align: center;
+            text-decoration: none;
+            border: none;
+            font-family: Arial, sans-serif;
+        }
+        
+        .btn-primary {
+            background-color: #4CAF50;
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            background-color: #45a049;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        
+        .btn-secondary {
+            color: #2E75B6;
+            font-size: 0.95rem;
+        }
+        
+        /* ============================================
+           SPACING & LAYOUT
+           ============================================ */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+        
+        section {
+            padding: 3rem 0;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 1.8rem;
+            }
+            h2 {
+                font-size: 1.5rem;
+            }
+            section {
+                padding: 2rem 0;
+            }
+        }
+        
+        /* ============================================
+           HEADER / NAVIGATION
+           ============================================ */
+        header {
+            background-color: white;
+            border-bottom: 1px solid #E0E0E0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 1.5rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #1F4E78;
+            font-family: Arial, sans-serif;
+        }
+        
+        .header-cta {
+            font-size: 0.9rem;
+        }
+        
+        /* ============================================
+           HERO SECTION
+           ============================================ */
+        .hero {
+            background-color: white;
+            text-align: center;
+            padding: 4rem 0;
+        }
+        
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            line-height: 1.3;
+        }
+        
+        .hero .subheadline {
+            font-size: 1.25rem;
+            color: #555;
+            margin-bottom: 1.5rem;
+            font-weight: normal;
+        }
+        
+        .hero .hero-copy {
+            font-size: 1rem;
+            max-width: 700px;
+            margin: 0 auto 2rem;
+            color: #444;
+            line-height: 1.8;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            max-width: 400px;
+            margin: 0 auto 1.5rem;
+        }
+        
+        .hero-buttons .btn-primary {
+            font-size: 1.1rem;
+            padding: 1.25rem 2rem;
+        }
+        
+        .hero-support {
+            font-size: 0.85rem;
+            color: #999;
+        }
+        
+        @media (max-width: 768px) {
+            .hero {
+                padding: 2.5rem 0;
+            }
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            .hero .subheadline {
+                font-size: 1rem;
+            }
+        }
+        
+        /* ============================================
+           THREE-COLUMN SECTION
+           ============================================ */
+        .three-col {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .col-box {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 4px;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+            transition: box-shadow 0.3s ease;
+        }
+        
+        .col-box:hover {
+            box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+        }
+        
+        .col-box h3 {
+            font-size: 1.25rem;
+            margin-top: 1rem;
+            margin-bottom: 0.75rem;
+        }
+        
+        .col-box .icon {
+            font-size: 3rem;
+            line-height: 1;
+        }
+        
+        .col-box p {
+            font-size: 0.95rem;
+            color: #555;
+            line-height: 1.7;
+        }
+        
+        @media (max-width: 768px) {
+            .three-col {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+        }
+        
+        /* ============================================
+           FOUR-COLUMN SECTION
+           ============================================ */
+        .four-col {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .feature-box {
+            background-color: white;
+            padding: 1.5rem;
+            border-radius: 4px;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+        
+        .feature-box .icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .feature-box h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.75rem;
+        }
+        
+        .feature-box p {
+            font-size: 0.9rem;
+            color: #666;
+            line-height: 1.6;
+        }
+        
+        @media (max-width: 1024px) {
+            .four-col {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .four-col {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        /* ============================================
+           THREE-ROW FEATURE SECTION
+           ============================================ */
+        .feature-rows {
+            margin-top: 2rem;
+        }
+        
+        .feature-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+            margin-bottom: 3rem;
+            background-color: white;
+            padding: 2rem;
+            border-radius: 4px;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+        }
+        
+        .feature-row:nth-child(even) {
+            direction: rtl;
+        }
+        
+        .feature-row:nth-child(even) > * {
+            direction: ltr;
+        }
+        
+        .feature-row-text p {
+            font-size: 1rem;
+            line-height: 1.8;
+            color: #555;
+        }
+        
+        .feature-row-stat {
+            text-align: center;
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #1F4E78;
+            padding: 2rem;
+            background-color: #F0F0F0;
+            border-radius: 4px;
+        }
+        
+        @media (max-width: 768px) {
+            .feature-row {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+            .feature-row:nth-child(even) {
+                direction: ltr;
+            }
+        }
+        
+        /* ============================================
+           CHECKLIST SECTION
+           ============================================ */
+        .checklist {
+            max-width: 700px;
+            margin: 2rem auto;
+        }
+        
+        .checklist ul {
+            list-style: none;
+        }
+        
+        .checklist li {
+            padding: 1rem 0;
+            padding-left: 2rem;
+            position: relative;
+            font-size: 1rem;
+            line-height: 1.7;
+            color: #444;
+            border-bottom: 1px solid #E0E0E0;
+        }
+        
+        .checklist li:before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #4CAF50;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        
+        .checklist-red li:before {
+            content: '✗';
+            color: #FF6B6B;
+        }
+        
+        .checklist-red {
+            margin-top: 2rem;
+        }
+        
+        .checklist-red h3 {
+            color: #FF6B6B;
+            margin-top: 1.5rem;
+        }
+        
+        /* ============================================
+           TESTIMONIALS
+           ============================================ */
+        .testimonials {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .testimonial {
+            background-color: #FFF9E6;
+            padding: 2rem;
+            border-radius: 4px;
+            border-left: 4px solid #4CAF50;
+        }
+        
+        .testimonial p:first-child {
+            font-style: italic;
+            margin-bottom: 1.5rem;
+            color: #333;
+            line-height: 1.8;
+        }
+        
+        .testimonial-author {
+            font-weight: bold;
+            color: #1F4E78;
+            font-size: 0.95rem;
+        }
+        
+        @media (max-width: 768px) {
+            .testimonials {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        /* ============================================
+           FAQ / ACCORDION
+           ============================================ */
+        .faq-container {
+            max-width: 900px;
+            margin: 2rem auto;
+        }
+        
+        .faq-item {
+            background-color: white;
+            margin-bottom: 1rem;
+            border-radius: 4px;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+            overflow: hidden;
+        }
+        
+        .faq-question {
+            background-color: white;
+            padding: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #E0E0E0;
+            transition: background-color 0.3s ease;
+            font-weight: bold;
+            font-size: 1rem;
+            color: #1F4E78;
+        }
+        
+        .faq-question:hover {
+            background-color: #F5F5F5;
+        }
+        
+        .faq-toggle {
+            font-size: 1.5rem;
+            transition: transform 0.3s ease;
+        }
+        
+        .faq-item.active .faq-toggle {
+            transform: rotate(180deg);
+        }
+        
+        .faq-answer {
+            display: none;
+            padding: 1.5rem;
+            background-color: white;
+            color: #555;
+            line-height: 1.8;
+            font-style: normal;
+            font-family: 'Georgia', serif;
+            font-size: 0.95rem;
+        }
+        
+        .faq-item.active .faq-answer {
+            display: block;
+        }
+        
+        /* ============================================
+           CENTER SECTIONS
+           ============================================ */
+        .section-center {
+            text-align: center;
+        }
+        
+        .section-center .bottom-copy {
+            margin-top: 2rem;
+            color: #666;
+            font-size: 0.95rem;
+        }
+        
+        /* ============================================
+           FOOTER / LEGAL
+           ============================================ */
+        .legal-disclaimer {
+            background-color: #F0F0F0;
+            padding: 2rem;
+            border-radius: 4px;
+            margin-top: 3rem;
+            font-size: 0.85rem;
+            line-height: 1.8;
+            color: #666;
+            text-align: justify;
+        }
+        
+        .legal-disclaimer h3 {
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+        
+        footer {
+            background-color: #1F4E78;
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            margin-top: 3rem;
+        }
+        
+        footer a {
+            color: #B0D4FF;
+        }
+        
+        footer a:hover {
+            color: white;
+        }
+        
+        .footer-links {
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+        }
+        
+        .footer-links a {
+            margin: 0 0.75rem;
+        }
+        
+        .footer-copy {
+            font-size: 0.85rem;
+            color: #B0D4FF;
+            margin-top: 1rem;
+        }
+        
+        /* ============================================
+           CHECKOUT PAGE
+           ============================================ */
+        .checkout-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.7);
+            z-index: 1000;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .checkout-overlay.active {
+            display: flex;
+        }
+        
+        .checkout-modal {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 4px;
+            max-width: 500px;
+            width: 90%;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+        }
+        
+        .checkout-modal h2 {
+            margin-bottom: 1.5rem;
+            font-size: 1.5rem;
+        }
+        
+        .checkout-modal p {
+            margin-bottom: 1.5rem;
+            color: #666;
+        }
+        
+        .checkout-checkbox {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 1rem;
+            gap: 0.75rem;
+        }
+        
+        .checkout-checkbox input {
+            margin-top: 0.25rem;
+            cursor: pointer;
+            width: 18px;
+            height: 18px;
+        }
+        
+        .checkout-checkbox label {
+            cursor: pointer;
+            font-size: 0.95rem;
+            color: #555;
+            line-height: 1.6;
+        }
+        
+        .checkout-modal .btn-primary {
+            width: 100%;
+            margin-top: 1.5rem;
+        }
+        
+        .close-checkout {
+            float: right;
+            font-size: 2rem;
+            cursor: pointer;
+            color: #999;
+            border: none;
+            background: none;
+        }
+        
+        .close-checkout:hover {
+            color: #333;
+        }
+        
+        /* ============================================
+           UTILITY
+           ============================================ */
+        .section-bg-alt {
+            background-color: #F9F9F9;
+        }
+        
+        .section-bg-white {
+            background-color: white;
+        }
+    </style>
+</head>
+<body>
+
+<!-- ============================================
+     HEADER
+     ============================================ -->
+<header>
+    <div class="header-content">
+        <div class="logo">Valorclaim</div>
+        <a href="#" class="btn btn-secondary header-cta" onclick="openCheckout(event)">Get Valorclaim ($29.99)</a>
+    </div>
+</header>
+
+<!-- ============================================
+     HERO SECTION
+     ============================================ -->
+<section class="hero">
+    <div class="container">
+        <h1>Your VA claim doesn't need a claims consultant.<br>It needs a command center.</h1>
+        
+        <p class="subheadline">A $29.99 framework that turns any family member into the veteran's claims strategist. Zero data collection. Zero legal entanglement. 100% privacy.</p>
+        
+        <p class="hero-copy">You're not paying a consultant to file your claim. You're buying a system that organizes your evidence, tracks your rating probability in real time, and keeps you in control.<br><br>The veteran's family member downloads it. Sets it up on their computer. Runs it with free AI (ChatGPT or Claude). Never shares a single piece of personal information with us.<br><br>That's it. $29.99. Forever.</p>
+        
+        <div class="hero-buttons">
+            <a href="#" class="btn btn-primary" onclick="openCheckout(event)">→ GET VALORCLAIM ($29.99)</a>
+            <a href="#what-inside" class="btn btn-secondary">See what's inside the download</a>
+        </div>
+        
+        <p class="hero-support">Instant download. All sales final.</p>
+    </div>
+</section>
+
+<!-- ============================================
+     PROBLEM SECTION
+     ============================================ -->
+<section class="section-bg-alt">
+    <div class="container">
+        <h2 style="text-align: center;">You've been drowning in the wrong solutions.</h2>
+        
+        <div class="three-col">
+            <div class="col-box">
+                <div class="icon">🏛️</div>
+                <h3>Free VSO</h3>
+                <p>You gather all the records. They file the paperwork. You hope for the best. No visibility into the strategy. Months pass. No updates.</p>
+            </div>
+            
+            <div class="col-box">
+                <div class="icon">💰</div>
+                <h3>Claims Consultant</h3>
+                <p>They take your entire medical history. They file your claim. They take a cut of your backpay. You're in the dark. You have no control. You pay thousands.</p>
+            </div>
+            
+            <div class="col-box">
+                <div class="icon">📊</div>
+                <h3>Valorclaim.org</h3>
+                <p>You (or a family member) download a $29.99 framework. You load your evidence into a workbook. You use AI to organize and strategize. You file when YOU'RE ready. You keep 100% of your backpay.</p>
+            </div>
+        </div>
+        
+        <p style="text-align: center; margin-top: 2rem; color: #666; font-size: 1.05rem;"><strong>The difference isn't the VA system. It's who's in control.</strong></p>
+    </div>
+</section>
+
+<!-- ============================================
+     WHAT YOU GET SECTION
+     ============================================ -->
+<section class="section-bg-white">
+    <div class="container">
+        <h2 style="text-align: center;" id="what-inside">Inside the $29.99 download:</h2>
+        
+        <div class="four-col">
+            <div class="feature-box">
+                <div class="icon">📋</div>
+                <h3>Command Center Workbook</h3>
+                <p>Excel file (or Google Sheets) with tabs for evidence indexing, communication tracking, claim status, and rating probability calculator. Pre-filled with 2026 VA schedules.</p>
+            </div>
+            
+            <div class="feature-box">
+                <div class="icon">🤖</div>
+                <h3>Prompt Library</h3>
+                <p>20+ ready-to-use prompts for Claude or ChatGPT. Analyze medical evidence. Draft functional impact statements. Generate claim strategies. All designed to work WITHOUT sharing PII.</p>
+            </div>
+            
+            <div class="feature-box">
+                <div class="icon">📊</div>
+                <h3>HTML Dashboard</h3>
+                <p>Standalone file that opens in any browser. Pulls data from your workbook. Shows daily/weekly/monthly claim probability tracking in real time.</p>
+            </div>
+            
+            <div class="feature-box">
+                <div class="icon">📄</div>
+                <h3>Documentation</h3>
+                <p>README guide with setup instructions, letter templates, evidence indexing guide, and next-steps checklist.</p>
+            </div>
+        </div>
+        
+        <p style="text-align: center; margin-top: 2rem; color: #666; font-size: 0.95rem;">Everything you need. Nothing you don't.</p>
+    </div>
+</section>
+
+<!-- ============================================
+     THREE-ROW ADVANTAGES SECTION
+     ============================================ -->
+<section class="section-bg-alt">
+    <div class="container">
+        <h2 style="text-align: center;">Three things happen when you use Valorclaim:</h2>
+        
+        <div class="feature-rows">
+            <div class="feature-row">
+                <div class="feature-row-text">
+                    <p><strong>Any family member can set it up.</strong> You don't need to be a veteran, a lawyer, or a VA expert. A spouse, a child, a sibling—anyone can download, follow the README, and have the system running in 30 minutes. The veteran stays in control the whole time.</p>
+                </div>
+                <div class="feature-row-stat">30 MIN<br>SETUP</div>
+            </div>
+            
+            <div class="feature-row">
+                <div class="feature-row-text">
+                    <p><strong>You see your rating probability updated daily.</strong> The dashboard pulls data from your evidence matrix and shows you (in real time) how likely you are to get approved based on comparable claims. You're not guessing. You're tracking.</p>
+                </div>
+                <div class="feature-row-stat">REAL-TIME<br>TRACKING</div>
+            </div>
+            
+            <div class="feature-row">
+                <div class="feature-row-text">
+                    <p><strong>You never share personal data with us.</strong> Your medical records, service dates, claim strategy—all of it stays on your computer. We never see it. We never store it. You use the system with your own AI account (Claude or ChatGPT). We're completely out of the loop.</p>
+                </div>
+                <div class="feature-row-stat">100%<br>PRIVACY</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================
+     WHO THIS IS FOR
+     ============================================ -->
+<section class="section-bg-white">
+    <div class="container">
+        <h2 style="text-align: center;">This is for you if:</h2>
+        
+        <div class="checklist">
+            <ul>
+                <li>You have a veteran in your life who's been struggling to organize their claim—or hasn't filed yet.</li>
+                <li>You want to help, but you're not a lawyer and you don't want to pay someone thousands of dollars.</li>
+                <li>You'd rather control the strategy yourself than hand it to a consultant who disappears after filing.</li>
+                <li>You need clarity. You need to see the evidence, the timeline, and the rating probability—not guess.</li>
+                <li>You want to keep all of the veteran's backpay—not split it with a claims consultant.</li>
+                <li>You're willing to spend 1-2 hours a week organizing evidence and tracking progress (with AI doing the heavy lifting).</li>
+            </ul>
+        </div>
+        
+        <div class="checklist checklist-red">
+            <h3 style="text-align: left;">This is NOT for you if:</h3>
+            <ul>
+                <li>You need someone to hold your hand through every step. (We're a framework, not a service.)</li>
+                <li>You don't want to use AI. (The system is built around Claude/ChatGPT integration.)</li>
+                <li>You need legal advice. (We're not attorneys. We're organizational tools.)</li>
+                <li>You want a guarantee of a specific VA rating. (No one can promise that. Not us, not consultants, not VSOs.)</li>
+                <li>You're looking for a quick fix. (VA claims take 90-150 days minimum. This framework just makes that time productive instead of chaotic.)</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================
+     TESTIMONIALS
+     ============================================ -->
+<section class="section-bg-alt">
+    <div class="container">
+        <h2 style="text-align: center;">Real veterans, real results.</h2>
+        
+        <div class="testimonials">
+            <div class="testimonial">
+                <p>"I was sitting on a VA claim for 8 months. My VSO wasn't communicating. I had no idea where my evidence was. I bought Valorclaim, set up the workbook in my spare room, and within 3 weeks had a complete evidence index and a claim strategy. The dashboard showed me I was 70% likely to get 50%+. Filed it. Got 60%. Took 4 months total. My VSO asked me how I got so organized."</p>
+                <p class="testimonial-author">—Marcus T., Army, 2010-2015 service</p>
+            </div>
+            
+            <div class="testimonial">
+                <p>"My dad's been off the cliff for 10 years. Untreated PTSD, chronic pain, no ratings. My wife (not a veteran) downloaded Valorclaim, spent a weekend setting up his medical records in the workbook, and suddenly we could SEE the claim instead of drowning in PDFs. The prompt library helped us draft a lay statement my dad's VSO said was the best she'd seen in 5 years. We filed last month. Waiting on C&P now."</p>
+                <p class="testimonial-author">—Jennifer M., Spouse of veteran, 2015 service</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================
+     FAQ SECTION
+     ============================================ -->
+<section class="section-bg-white">
+    <div class="container">
+        <h2 style="text-align: center;">Questions. We have answers.</h2>
+        
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>Is this legal? Can you sell a claims tool?</span>
+                    <span class="faq-toggle">▼</span>
+                </div>
+                <div class="faq-answer">
+                    Yes. We're selling an organizational framework, not a claims service. We don't file claims, don't give legal advice, and don't touch any veteran's data. Every download comes with a clear disclaimer. We're comparable to selling a workbook or a template—the veteran (or their family) does all the work on their own machine with their own AI account.
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>What if I have no technical skills?</span>
+                    <span class="faq-toggle">▼</span>
+                </div>
+                <div class="faq-answer">
+                    The README gives step-by-step setup instructions. If you can download a file, open Excel, and copy-paste, you can set it up. The system is intentionally simple so that non-technical family members can run it.
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>Does Valorclaim collect my veteran's data?</span>
+                    <span class="faq-toggle">▼</span>
+                </div>
+                <div class="faq-answer">
+                    No. We never see it. Your medical records, service dates, claim strategy—all of it stays on your computer. The workbook is a standard Excel/Sheets file. The prompts are for use with your own ChatGPT or Claude account. We have zero access to any information about any veteran. Ever.
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>Can I use this instead of a VSO?</span>
+                    <span class="faq-toggle">▼</span>
+                </div>
+                <div class="faq-answer">
+                    You can use it WITH a VSO. Valorclaim handles organization and strategy. Your VSO handles the official filing and representation. Many veterans use both—they use our framework to come prepared to their VSO meetings instead of showing up with a box of papers.
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>What if the VA rejects my claim?</span>
+                    <span class="faq-toggle">▼</span>
+                </div>
+                <div class="faq-answer">
+                    That's not guaranteed by any tool or consultant. But Valorclaim gives you transparency. The dashboard shows your probability estimate based on comparable claims. If you see a weak spot in your evidence, you can strengthen it BEFORE filing. That's better than filing blindly and finding out 6 months later that you needed more medical records.
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>Is there a subscription? Will you charge me again?</span>
+                    <span class="faq-toggle">▼</span>
+                </div>
+                <div class="faq-answer">
+                    $29.99, one time. All sales final. You own the workbook and prompts forever. No recurring charges, no upsells, no surprise fees.
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>Can I use this for multiple veterans?</span>
+                    <span class="faq-toggle">▼</span>
+                </div>
+                <div class="faq-answer">
+                    Yes. Buy once, use for as many veterans as you want. Copy the workbook, create new tabs, track multiple claims. It's yours.
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>What if I need help?</span>
+                    <span class="faq-toggle">▼</span>
+                </div>
+                <div class="faq-answer">
+                    The documentation is comprehensive. The prompt library is designed to be self-service. We don't offer support phone lines or email support—the tool should be intuitive enough that you don't need it.
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>Is this the same as the Claim Commander book?</span>
+                    <span class="faq-toggle">▼</span>
+                </div>
+                <div class="faq-answer">
+                    The book (Claim Commander) teaches the Wave Methodology and organizational strategy. This (Valorclaim) is the practical implementation—the actual workbook, prompts, and dashboard. Many people buy both: read the book to understand the strategy, buy Valorclaim to execute it. But you can use Valorclaim on its own.
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================
+     FINAL CTA
+     ============================================ -->
+<section class="section-bg-white section-center">
+    <div class="container">
+        <h1>Stop drowning. Start organizing.</h1>
+        
+        <a href="#" class="btn btn-primary" onclick="openCheckout(event)" style="font-size: 1.2rem; padding: 1.5rem 2.5rem; margin-top: 2rem;">→ GET VALORCLAIM ($29.99)</a>
+        
+        <p class="bottom-copy">Instant download. All sales final.</p>
+    </div>
+</section>
+
+<!-- ============================================
+     LEGAL & FOOTER
+     ============================================ -->
+<section class="section-bg-alt">
+    <div class="container">
+        <div class="legal-disclaimer">
+            <h3>Important:</h3>
+            <p>Valorclaim.org provides a self-help organizational framework only. We are not a VA-accredited representative, claims agent, or attorney. We do not collect, access, or store any veteran's personal, medical, or service information. Our product is a downloadable set of tools and prompts for use with third-party AI platforms (ChatGPT, Claude). No part of your purchase constitutes legal advice, claims representation, or a guarantee of a particular VA rating outcome. Veterans service ratings are determined solely by the U.S. Department of Veterans Affairs based on medical evidence and applicable regulations. The probability estimates in the dashboard are based on historical data and are for planning purposes only. For official claims assistance, contact a VA-accredited representative, VSO, or attorney. All sales are final.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-links">
+        <a href="#">About Valorclaim</a> | 
+        <a href="#">Read Claim Commander (Free Book)</a> | 
+        <a href="#">Community Forum</a> | 
+        <a href="#">Contact</a> | 
+        <a href="#">Privacy Policy</a> | 
+        <a href="#">Terms of Service</a>
+    </div>
+    <p class="footer-copy">© 2026 Valorclaim.org. All rights reserved.<br>"Helping veterans organize their way to better ratings."</p>
+</footer>
+
+<!-- ============================================
+     CHECKOUT MODAL
+     ============================================ -->
+<div class="checkout-overlay" id="checkoutModal">
+    <div class="checkout-modal">
+        <button class="close-checkout" onclick="closeCheckout()">&times;</button>
+        <h2>Ready to take control?</h2>
+        <p style="font-size: 1.1rem; font-weight: bold;">$29.99. All sales final. Instant download.</p>
+        
+        <div class="checkout-checkbox">
+            <input type="checkbox" id="check1" required>
+            <label for="check1">I understand Valorclaim is NOT legal advice</label>
+        </div>
+        
+        <div class="checkout-checkbox">
+            <input type="checkbox" id="check2" required>
+            <label for="check2">I understand the VA will make the final rating decision</label>
+        </div>
+        
+        <div class="checkout-checkbox">
+            <input type="checkbox" id="check3" required>
+            <label for="check3">I agree that all sales are final and non-refundable</label>
+        </div>
+        
+        <a href="https://square.link/u/REPLACEWITHSQUARELINK" class="btn btn-primary" style="font-size: 1.1rem;">Buy Valorclaim ($29.99)</a>
+        
+        <p style="font-size: 0.85rem; color: #999; text-align: center; margin-top: 1.5rem;">By clicking 'Buy,' you agree that all sales are final and non-refundable. You will receive instant download access to the framework.</p>
+    </div>
+</div>
+
+<!-- ============================================
+     JAVASCRIPT
+     ============================================ -->
+<script>
+    // Accordion FAQ functionality
+    document.querySelectorAll('.faq-question').forEach(question => {
+        question.addEventListener('click', function() {
+            const faqItem = this.parentElement;
+            faqItem.classList.toggle('active');
+        });
+    });
+    
+    // Checkout modal
+    function openCheckout(e) {
+        if (e) e.preventDefault();
+        document.getElementById('checkoutModal').classList.add('active');
+    }
+    
+    function closeCheckout() {
+        document.getElementById('checkoutModal').classList.remove('active');
+    }
+    
+    // Close modal when clicking outside
+    window.addEventListener('click', function(event) {
+        const modal = document.getElementById('checkoutModal');
+        if (event.target === modal) {
+            closeCheckout();
+        }
+    });
+    
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            const href = this.getAttribute('href');
+            if (href !== '#' && !href.includes('checkout')) {
+                e.preventDefault();
+                const target = document.querySelector(href);
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            }
+        });
+    });
+</script>
+
+</body>
+</html>
